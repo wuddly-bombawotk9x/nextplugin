@@ -1,0 +1,2 @@
+# nextplugin
+Python script
